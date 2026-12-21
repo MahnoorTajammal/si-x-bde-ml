@@ -7,13 +7,7 @@ DOI of this archive: **<add Zenodo DOI after the first release>**
 ```
 data/
   Si-Training-Dataset.csv      1,000 training compounds (SMILES, bond_type, BDE_kcal_mol, 17 descriptors)
-  Si-Test-Dataset.csv          200 external test compounds (compound_0338 label corrected: 51.63 -> 77.89 kcal/mol)
-  mapping/                     the 1,200 generated structures and the DFT job mapping
-    silicon_covalent_1200.csv        generated SMILES (first 1,200 in alphabetical order of the generated pool)
-    mapping_silicon_fragments.csv    compound -> parent/fragment Gaussian inputs and the Si-X bond type cleaved
-    mapping_silicon_parents.csv      number of bonds of each Si-X type per compound
-    compound_job_mapping.csv         compound -> Gaussian job file
-    silicon_bond_statistics.csv      total bond counts over the 1,200 structures
+  Si-Test-Dataset.csv          200 external test compounds 
 code/
   generate_dataset.py                    structure generator (substituent enumeration, seed 42)
   common.py                              shared splits, models, metrics (seed 42)
@@ -24,8 +18,7 @@ code/
   05_deepnn_repeated_cv_colab.py         Deep NN: seeds, 5x3 CV, permutation importance, SHAP   (PyTorch)
   08_gnn_repeated_cv_colab.py, _gnn_lib.py   GNN: seeds and CV                                 (PyTorch)
   09, 10, 11, 12, 13_*.py                figures and summary tables (manuscript figures 3, 7-9, 11-15)
-  07_*.py, update_label_0338.py, ...     helper scripts used for the label check of compound_0338
-results/                       all outputs quoted in the manuscript (CSV/JSON) and figures (results/figs)
+  07_*.py, , ...     
 Si_X_revision_colab.ipynb      Colab notebook that runs everything in order
 ```
 
@@ -33,7 +26,7 @@ Si_X_revision_colab.ipynb      Colab notebook that runs everything in order
 ```
 pip install -r requirements.txt
 cd code
-export SI_DATA=data SI_RES=results       # (Windows: set SI_DATA=data ...)
+export SI_DATA=data SI_RES=results       
 python 01_baseline_bootstrap_perclass.py
 python 02_cv_split_importance_structure.py
 python 03_nested_cv_tuning.py RF XGBoost SVR ; python 03_nested_cv_tuning.py MLP
@@ -47,8 +40,8 @@ Or open `Si_X_revision_colab.ipynb` in Google Colab (GPU runtime), upload the re
 ## Notes
 * BDE here is the electronic dissociation energy D_e = E(frag1) + E(frag2) - E(parent) at UCAM-B3LYP/LANL2DZ (Gaussian 16, Rev. A.03), without zero-point or thermal corrections.
 * The `QC_*` columns are RDKit Gasteiger-charge descriptors (not DFT orbital properties); `EL_x_electronegativity` and `EL_si_x_radius_sum` are constant within each bond class.
-* The compounds are computer-generated and largely hypothetical; the 1,200 structures are the alphabetically first 1,200 of the generated pool, not a random sample.
-* Exact numbers can differ slightly between library versions; results in `results/` come from the run reported in the manuscript.
+* The compounds are computer-generated; the 1,200 structures are the alphabetically first 1,200 of the generated pool, not a random sample.
+* Exact numbers can differ slightly between library versions.
 
 ## Licence
 Code: MIT. Data and results: CC BY 4.0.

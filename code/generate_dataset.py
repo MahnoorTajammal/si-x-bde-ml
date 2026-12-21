@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
 """
-Silicon Covalent Compound SMILES Generator
 
 Generates 1200 unique silicon covalent compounds as SMILES strings.
-Silicon is TETRAVALENT (4 bonds), unlike aluminium (3 bonds).
+Silicon is TETRAVALENT (4 bonds).
 
 Output:
   - silicon_covalent_1200.csv

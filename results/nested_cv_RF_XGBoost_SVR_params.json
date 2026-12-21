@@ -1,0 +1,107 @@
+{
+ "grids": {
+  "RF": {
+   "max_features": [
+    "0.3",
+    "0.6",
+    "1.0"
+   ],
+   "min_samples_leaf": [
+    "1",
+    "2",
+    "4"
+   ]
+  },
+  "XGBoost": {
+   "learning_rate": [
+    "0.03",
+    "0.05",
+    "0.1"
+   ],
+   "max_depth": [
+    "3",
+    "5",
+    "7"
+   ]
+  },
+  "SVR": {
+   "C": [
+    "1",
+    "10",
+    "100"
+   ],
+   "epsilon": [
+    "0.1",
+    "1.0"
+   ]
+  }
+ },
+ "selected_per_outer_fold": {
+  "RF": [
+   {
+    "max_features": "1.0",
+    "min_samples_leaf": "1"
+   },
+   {
+    "max_features": "1.0",
+    "min_samples_leaf": "1"
+   },
+   {
+    "max_features": "1.0",
+    "min_samples_leaf": "1"
+   },
+   {
+    "max_features": "0.6",
+    "min_samples_leaf": "1"
+   },
+   {
+    "max_features": "1.0",
+    "min_samples_leaf": "1"
+   }
+  ],
+  "XGBoost": [
+   {
+    "learning_rate": "0.05",
+    "max_depth": "7"
+   },
+   {
+    "learning_rate": "0.05",
+    "max_depth": "5"
+   },
+   {
+    "learning_rate": "0.03",
+    "max_depth": "7"
+   },
+   {
+    "learning_rate": "0.03",
+    "max_depth": "7"
+   },
+   {
+    "learning_rate": "0.05",
+    "max_depth": "7"
+   }
+  ],
+  "SVR": [
+   {
+    "C": "100",
+    "epsilon": "1.0"
+   },
+   {
+    "C": "100",
+    "epsilon": "0.1"
+   },
+   {
+    "C": "100",
+    "epsilon": "1.0"
+   },
+   {
+    "C": "100",
+    "epsilon": "0.1"
+   },
+   {
+    "C": "100",
+    "epsilon": "0.1"
+   }
+  ]
+ }
+}

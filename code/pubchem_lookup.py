@@ -1,6 +1,4 @@
-"""PubChem existence check of the generated compounds (as run by the authors, with two safeguards added):
- (1) a hit counts only if a valid CID (> 0) is returned; (2) network/server errors are recorded separately and retried, so they are not
- counted as 'not in PubChem'.   pip install pubchempy tqdm"""
+"""PubChem existence check of the generated compounds"""
 import time, pandas as pd, pubchempy as pcp
 from rdkit import Chem
 from tqdm import tqdm

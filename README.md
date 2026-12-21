@@ -48,8 +48,8 @@ Code: MIT. Data and results: CC BY 4.0.
 
 ## Authors
 * **Mahnoor Tajammal** — Department of Chemistry, COMSATS University, Abbottabad Campus, Abbottabad, 22060, Pakistan (tajammalmahnoor@gmail.com)
-* **Khurshid Ayub*** (corresponding author) — Department of Chemistry, COMSATS University, Abbottabad Campus, Abbottabad, 22060, Pakistan (khurshid@cuiatd.edu.pk; ORCID 0000-0003-0990-1860)
+* **Khurshid Ayub** (corresponding author) — Department of Chemistry, COMSATS University, Abbottabad Campus, Abbottabad, 22060, Pakistan (khurshid@cuiatd.edu.pk; ORCID 0000-0003-0990-1860)
 
 ## How to cite
-Tajammal, M.; Ayub, K. High-Throughput Prediction of Si–X Bond Dissociation Energies via DFT-Trained Machine Learning: From Random Forest to Deep Neural Networks. *(journal, year, DOI — add after publication)*.
-Archive: Zenodo DOI **<add after the first release>**.
+Tajammal, M.; Ayub, K. High-Throughput Prediction of Si–X Bond Dissociation Energies via DFT-Trained Machine Learning: From Random Forest to Deep Neural Networks. .
+Archive: Zenodo DOI **[doi.org/10.5281/zenodo.25487846]**.

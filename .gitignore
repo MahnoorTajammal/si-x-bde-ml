@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.bak
+.ipynb_checkpoints/
+data_clean/
+results_excl/
+results_asis/

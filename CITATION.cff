@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article and this archive."
+title: "High-Throughput Prediction of Si-X Bond Dissociation Energies via DFT-Trained Machine Learning: From Random Forest to Deep Neural Networks (code and data)"
+authors:
+  - family-names: Tajammal
+    given-names: Mahnoor
+    affiliation: "Department of Chemistry, COMSATS University, Abbottabad Campus, Abbottabad, 22060, Pakistan"
+  - family-names: Ayub
+    given-names: Khurshid
+    affiliation: "Department of Chemistry, COMSATS University, Abbottabad Campus, Abbottabad, 22060, Pakistan"
+    orcid: "https://orcid.org/0000-0003-0990-1860"
+license: MIT

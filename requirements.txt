@@ -1,0 +1,12 @@
+numpy
+pandas
+scipy
+scikit-learn
+xgboost
+rdkit
+shap
+matplotlib
+seaborn
+umap-learn
+torch
+python-docx

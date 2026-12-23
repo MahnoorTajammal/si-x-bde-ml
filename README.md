@@ -1,7 +1,7 @@
 # High-Throughput Prediction of Si–X Bond Dissociation Energies via DFT-Trained Machine Learning: From Random Forest to Deep Neural Networks
 
 Code, data and results for the manuscript of the same title (M. Tajammal, K. Ayub).
-DOI of this archive: **<add Zenodo DOI after the first release>**
+DOI of this archive: **[doi.org/10.5281/zenodo.25487846]**.
 
 ## What is here
 ```
